@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# TSTOEAO private configuration
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+
+# Private research data and generated caches
+private/
+knowledge_library/
+research_data/
+cache/
+indexes/
+*.pkl
+*.pickle
+*.faiss
+*.npz
+*.sqlite
+*.sqlite3
