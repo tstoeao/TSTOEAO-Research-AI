@@ -1,0 +1,9 @@
+gradio
+spaces
+pypdf
+python-docx
+scikit-learn
+huggingface-hub
+numpy
+scipy
+torch
